@@ -4,7 +4,7 @@ title: "Evaluating LLM-Derived Intent, Metadata, and Recency in Recommender Syst
 type: software
 authors:
   - family-names: Kim
-    given-names: Jin-Uk
+    given-names: JinUk
     affiliation: "Department of Data Science, Hanyang University"
   - family-names: Yu
     given-names: EunSeon
