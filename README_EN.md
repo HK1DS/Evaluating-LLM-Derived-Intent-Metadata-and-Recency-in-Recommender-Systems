@@ -6,7 +6,7 @@
 
 `Python 3.11` · `PyTorch` · `RecBole` · `LLM / RAG` · `Knowledge Graph`
 
-Graduation research project, Department of Data Science, Hanyang University (2026) — JinUk Kim and EunSeon Yu; project advisor: HyunJoon Kim.
+Graduation research project, Department of Data Science, Hanyang University (2026) — JinUk Kim and EunSun Yu; project advisor: HyunJoon Kim.
 
 We evaluate recency, item metadata, and LLM-derived intent as auxiliary signals for collaborative filtering (CF) on MovieLens 25M and Goodreads Children. **The proposed model is MF + Recency, which reuses the existing MF item embeddings and introduces just one trainable scalar.** Metadata and LLM intent are evaluated separately through ablations.
 
